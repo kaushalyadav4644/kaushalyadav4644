@@ -523,19 +523,7 @@ Actively improving problem-solving and programming skills through coding practic
 
 
 
----
 
-# 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kaushalyadav4644&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="Kaushal Yadav GitHub Contribution Activity Graph"
-  />
-</p>
-
----
 
 
 <!-- CONNECT -->
