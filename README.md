@@ -521,19 +521,22 @@ Actively improving problem-solving and programming skills through coding practic
   <img src="https://streak-stats.demolab.com?user=kaushalyadav4644&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
+
+
 ---
 
 # 📈 Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=kaushalyadav4644&theme=tokyo-night&hide_border=true&area=true&custom_title=Kaushal%20Yadav%27s%20Contribution%20Graph"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kaushalyadav4644&theme=tokyo-night&hide_border=true&area=true"
     width="100%"
-    alt="GitHub contribution activity graph"
+    alt="Kaushal Yadav GitHub Contribution Activity Graph"
   />
 </p>
 
 ---
+
 
 <!-- CONNECT -->
 
