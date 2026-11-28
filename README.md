@@ -168,6 +168,7 @@ I'm interested in opportunities where I can:
 - Contributing to real-world full-stack application development.
 
 **Key Work:**
+
 - 💰 Business & Accounting Dashboard
 - 🛵 Riders Application
 - ⚛️ React.js Frontend Development
@@ -194,6 +195,7 @@ I'm interested in opportunities where I can:
 - Contributed to application performance improvements.
 
 **Key Skills:**
+
 - Full-Stack Web Development
 - REST API Integration
 - Authentication
@@ -223,6 +225,7 @@ I'm interested in opportunities where I can:
 - Improved application functionality and user experience.
 
 **Key Projects:**
+
 - ✈️ Travel Booking Web Application
 - 🎬 Streaming Service
 - 🌐 Portfolio Application
@@ -494,9 +497,9 @@ Actively improving problem-solving and programming skills through coding practic
 # 📄 Resume
 
 <p align="center">
- <a href="Kaushal_Yadav_Resume.pdf" target="_blank">
-  <img src="https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-</a>
+  <a href="https://github.com/kaushalyadav4644/kaushalyadav4644/blob/main/Kaushal_Yadav_Resume.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -523,7 +526,11 @@ Actively improving problem-solving and programming skills through coding practic
 # 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaushalyadav4644&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=kaushalyadav4644&theme=tokyo-night&hide_border=true&area=true&custom_title=Kaushal%20Yadav%27s%20Contribution%20Graph"
+    width="100%"
+    alt="GitHub contribution activity graph"
+  />
 </p>
 
 ---
