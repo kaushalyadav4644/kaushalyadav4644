@@ -494,9 +494,9 @@ Actively improving problem-solving and programming skills through coding practic
 # 📄 Resume
 
 <p align="center">
-  <a href="YOUR_RESUME_PDF_LINK">
-    <img src="https://img.shields.io/badge/Download-My%20Resume-red?style=for-the-badge&logo=adobeacrobatreader"/>
-  </a>
+ <a href="Kaushal_Yadav_Resume.pdf" target="_blank">
+  <img src="https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+</a>
 </p>
 
 ---
