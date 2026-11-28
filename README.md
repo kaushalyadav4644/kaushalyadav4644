@@ -1,16 +1,8 @@
-<!-- Animated Top Wave Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2563eb&height=120&section=header" width="100%" />
-</p>
-
 <h1 align="center">Hi 👋, I'm Kaushal Yadav</h1>
 
-<!-- Animated Typing Subtitle -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Aspiring+Full-Stack+Developer;MERN+Stack+Developer+%7C+Problem+Solver" alt="Typing SVG" />
-  </a>
-</p>
+<h3 align="center">
+Computer Science Engineering Student | Aspiring Full-Stack Developer
+</h3>
 
 <p align="center">
   <img src="https://github.com/kaushalyadav4644.png" 
@@ -19,7 +11,6 @@
        alt="Kaushal Yadav"/>
 </p>
 
-<!-- Social Links + Profile View Counter -->
 <p align="center">
   <a href="https://personal-portfolio-yadav19.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge"/>
@@ -32,15 +23,11 @@
   <a href="https://github.com/kaushalyadav4644">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
-
-  <img src="https://komarev.com/ghpvc/?username=kaushalyadav4644&color=blue&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
-
-<img align="right" alt="Coding Animation" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
 I'm **Kaushal Yadav**, a Computer Science Engineering student and
 aspiring Full-Stack Developer who enjoys building modern and
@@ -57,8 +44,6 @@ real-world web applications.
 - 🤖 Exploring Generative AI
 - 💼 Looking for Internship & Full-Stack opportunities
 - 🔨 Passionate about building real-world projects
-
-<br clear="right"/>
 
 ---
 
@@ -251,9 +236,4 @@ Worked on:
 
 <p align="center">
 ⭐ Thanks for visiting my GitHub profile!
-</p>
-
-<!-- Animated Footer Wave Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:1e3a8a&height=100&section=footer" width="100%" />
 </p>
