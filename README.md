@@ -1,10 +1,9 @@
-
 <!-- ================================================= -->
 <!--                  ANIMATED HEADER                  -->
 <!-- ================================================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Kaushal%20Yadav&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200§ion=header&text=Kaushal%20Yadav&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
 <h1 align="center">Hi 👋, I'm Kaushal Yadav</h1>
@@ -14,7 +13,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer+%F0%9F%9A%80;Full-Stack+Web+Developer+%F0%9F%92%BB;React+%7C+Node.js+%7C+MongoDB;Building+Real-World+Applications;Always+Learning+and+Improving+%F0%9F%94%A5" alt="Typing Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00C9FF¢er=true&vCenter=true&width=650&lines=Full-Stack+Developer+%40+AI+Nexus+Quantum+%F0%9F%9A%80;MERN+Stack+Developer+%F0%9F%92%BB;React+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Building+Real-World+Applications;Always+Learning+and+Improving+%F0%9F%94%A5" alt="Typing Animation"/>
 </p>
 
 <p align="center">
@@ -35,6 +34,10 @@
   <a href="https://github.com/kaushalyadav4644">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 </p>
 
 ---
@@ -78,6 +81,10 @@ I'm interested in opportunities where I can:
 - 🔗 Develop RESTful APIs and backend services.
 - 🤝 Collaborate with experienced developers.
 - 📚 Learn new technologies and improve my skills.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</p>
 
 ---
 
@@ -143,15 +150,43 @@ I'm interested in opportunities where I can:
 | Analytics | Power BI |
 | Concepts | Authentication, CRUD, Responsive Design |
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</p>
+
 ---
 
 <!-- EXPERIENCE -->
 
 # 💼 Professional Experience
 
-## 1. Full Stack Developer Intern
+## 1. Full Stack Developer (Remote)
 
-**BUYQK VENTURES PRIVATE LIMITED**
+**AI Nexus Quantum Private Limited**
+
+📅 1 December 2026 – Present
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB, REST APIs, JavaScript
+
+**Responsibilities:**
+
+- Designing, developing, and maintaining responsive web applications using React.js, Node.js, Express.js, and MongoDB.
+- Building and integrating RESTful APIs, authentication flows, and database-driven features.
+- Writing clean, well-documented, testable code and participating in code reviews, debugging, and testing.
+- Collaborating with the founders and team on product planning, delivery, and continuous improvement.
+
+**Key Focus:**
+
+- ⚛️ Full-Stack MERN Development
+- 🔗 RESTful APIs & Authentication
+- 🧪 Testing, Debugging & Code Reviews
+- 🚀 Product Planning & Delivery
+
+---
+
+## 2. Full Stack Developer Collaborator
+
+**BUYQK VENTURES PRIVATE LIMITED (BuyQK Labs)**
 
 📅 13 August 2026 – Present
 
@@ -176,7 +211,7 @@ I'm interested in opportunities where I can:
 
 ---
 
-## 2. Full Stack Developer
+## 3. Full Stack Developer
 
 **Yinolite**
 
@@ -205,7 +240,7 @@ I'm interested in opportunities where I can:
 
 ---
 
-## 3. Full Stack Developer
+## 4. Full Stack Developer
 
 **InternEzy**
 
@@ -229,6 +264,10 @@ I'm interested in opportunities where I can:
 - ✈️ Travel Booking Web Application
 - 🎬 Streaming Service
 - 🌐 Portfolio Application
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</p>
 
 ---
 
@@ -399,6 +438,10 @@ My personal portfolio website showcasing my skills, projects and development jou
   </a>
 </p>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</p>
+
 ---
 
 <!-- DEVELOPMENT CAPABILITIES -->
@@ -502,6 +545,10 @@ Actively improving problem-solving and programming skills through coding practic
   </a>
 </p>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+</p>
+
 ---
 
 <!-- GITHUB STATS -->
@@ -521,10 +568,11 @@ Actively improving problem-solving and programming skills through coding practic
   <img src="https://streak-stats.demolab.com?user=kaushalyadav4644&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaushalyadav4644&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
+</p>
 
-
-
-
+---
 
 <!-- CONNECT -->
 
@@ -561,7 +609,7 @@ Actively improving problem-solving and programming skills through coding practic
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C9FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning+and+Keep+Growing!;Let's+Build+Something+Amazing!" alt="Footer Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C9FF¢er=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning+and+Keep+Growing!;Let's+Build+Something+Amazing!" alt="Footer Animation"/>
 </p>
 
 <p align="center">
@@ -569,5 +617,5 @@ Actively improving problem-solving and programming skills through coding practic
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120§ion=footer" width="100%"/>
 </p>
